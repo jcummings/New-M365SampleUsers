@@ -32,7 +32,8 @@
     .\New-M365SampleUsers.ps1 -NumberOfUsers 5 -Domain "fabrikam.com" -Department "Sales" -Location "New York" -DryRun
 
 .NOTES
-    Author: Microsoft 365 Admin
+    Author: John Cummings
+    Email: john@jcummings.net
     Version: 1.1
     Requires: Microsoft Graph PowerShell SDK
 #>
