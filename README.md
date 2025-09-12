@@ -5,14 +5,14 @@ This PowerShell script generates random Microsoft 365 user accounts with realist
 ## Features
 
 - ✅ Generates 1-50 user accounts with realistic names
-- ✅ Uses predefined lists of common first and last names
+- ✅ Uses comprehensive lists of **200+ first names and 270+ last names**
 - ✅ Creates unique usernames and email addresses
 - ✅ Generates secure temporary passwords (8-16 characters)
 - ✅ **Built-in prerequisite checks** - no bootstrap files needed
 - ✅ Supports dry-run mode to preview without creating
 - ✅ Comprehensive logging and error handling
 - ✅ Exports results to CSV file
-- ✅ Assigns random job titles for variety
+- ✅ Assigns from **140+ diverse job titles** covering all organizational levels
 - ✅ **Self-contained** - everything in one script
 
 ## Prerequisites
@@ -178,9 +178,9 @@ Ensure your account has one of the following roles:
 ## Script Logic
 
 ### Name Generation
-- Uses arrays of 80+ common first names and 70+ common last names
+- Uses comprehensive arrays of **200+ first names and 270+ last names**
 - Ensures no duplicate name combinations
-- Creates realistic full names
+- Creates realistic full names with high diversity
 
 ### Username Generation  
 - Format: `firstname.lastname@domain.com`
@@ -194,9 +194,10 @@ Ensure your account has one of the following roles:
 - Automatic retry with shorter passwords if API errors occur
 
 ### Job Title Assignment
-- Randomly assigns from 20 common job titles
-- Adds variety to user profiles
-- Useful for organizational chart testing
+- Randomly assigns from **140+ diverse job titles**
+- Includes roles from entry-level to C-suite executives
+- Covers technical, business, and management positions
+- Adds realistic variety to user profiles for comprehensive organizational testing
 
 ## License
 
